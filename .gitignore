@@ -1,1 +1,24 @@
-mendeley_written_numbers/
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Datasets
+data/raw/
+data/processed/
+*.zip
+*.rar
+
+# Trained models
+*.pt
+*.pth
+*.ckpt
+
+# Environment variables
+.env
